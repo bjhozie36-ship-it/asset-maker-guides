@@ -27,7 +27,9 @@ This costs nothing and keeps your fields in a file you control. The work is plac
 
 I make [Sheet Fields](https://bhoz4.itch.io/sheet-fields?utm_source=github&utm_medium=guide&utm_campaign=make-character-sheet-pdf-fillable) ($15). You place named text fields and checkboxes on a plain PDF. It saves the field layout as JSON. When a later PDF has matching page geometry, you apply the same layout to it and export a fillable PDF. You keep working from the PDF your layout program exports. You unzip it and open index.html in desktop Chrome. The download includes a worked sample and a quick-start guide.
 
-> It places text fields and checkboxes only. It needs desktop Chrome 140 or newer and an unrotated, unencrypted plain PDF. A saved layout only fits a later PDF with matching page geometry, so a resized or re-paginated sheet needs fields moved. Review alignment after each revision. There is no free demo.
+> It places text fields and checkboxes only. It needs desktop Chrome 140 or newer and an unrotated, unencrypted plain PDF. A saved layout only fits a later PDF with matching page geometry, so a resized or re-paginated sheet needs fields moved. Review alignment after each revision.
+
+[Try the free demo in your browser](https://bhoz4-tools.pages.dev/try/sheet-fields/). It runs on the built-in sample or your own files, and nothing is uploaded. It allows 8 fields on a sheet. Export is in the full version.
 
 ## Which one to use
 

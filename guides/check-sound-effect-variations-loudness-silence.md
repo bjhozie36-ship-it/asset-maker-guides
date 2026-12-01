@@ -31,7 +31,9 @@ Normalising every take to one target is quick. It is not always right: a soft fo
 
 I make [SFX Variation Proof](https://bhoz4.itch.io/sfx-variation-proof?utm_source=github&utm_medium=guide&utm_campaign=check-sound-effect-variations-loudness-silence) ($9). You drop in the WAVs. It groups them by cue name and compares each take with its family. It flags RMS outliers, quiet starts, families that mix sample rates or channel counts, and full-scale peaks. You set the limits, filter to the takes that need a listen, and export a CSV with every measurement and the limits used. In the built-in synthetic sample it flags switch_04: 12.3 dB under its family and starting 112 ms late.
 
-> It reads WAV (16, 24 or 32-bit PCM, or float), FLAC, Ogg Vorbis, Opus and MP3, up to 100 files per run. Compressed files are decoded by your browser first, so a lossy file can read slightly different from its WAV master. It flags problems and does not fix levels or trim audio, so you still need Fix 1 or 2 for the edit. RMS includes silence, so a take with a long silent tail reads quieter. It runs in desktop Chrome. There is no free demo, so if the ffmpeg loop already suits you, keep using it.
+> It reads WAV (16, 24 or 32-bit PCM, or float), FLAC, Ogg Vorbis, Opus and MP3, up to 100 files per run. Compressed files are decoded by your browser first, so a lossy file can read slightly different from its WAV master. It flags problems and does not fix levels or trim audio, so you still need Fix 1 or 2 for the edit. RMS includes silence, so a take with a long silent tail reads quieter. It runs in desktop Chrome.
+
+[Try the free demo in your browser](https://bhoz4-tools.pages.dev/try/sfx-variation-proof/). It runs on the built-in sample or your own files, and nothing is uploaded. It reads up to 5 of your own files. Export is in the full version.
 
 ## Which one to use
 

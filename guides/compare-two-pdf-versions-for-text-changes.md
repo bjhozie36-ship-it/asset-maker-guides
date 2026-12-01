@@ -33,7 +33,9 @@ This ignores reflow, so it finds real wording changes. The cost is that you lose
 
 I make [Edition Compare](https://bhoz4.itch.io/edition-compare?utm_source=github&utm_medium=guide&utm_campaign=compare-two-pdf-versions-for-text-changes) ($12). It compares the extracted text of a reference and a revised edition across pagination changes. You review replacements, additions and removals with their PDF page numbers. It also checks page counts and page sizes, and it exports a CSV report. You unzip it and open index.html in desktop Chrome. The download includes a worked sample and a quick-start guide.
 
-> It needs PDFs with text layers, so scanned pages will not work. Headers, footers, hyphenation and changes in reading order can affect the text it extracts. It compares text, page counts and page sizes, not images or the look of the page. There is no free demo.
+> It needs PDFs with text layers, so scanned pages will not work. Headers, footers, hyphenation and changes in reading order can affect the text it extracts. It compares text, page counts and page sizes, not images or the look of the page.
+
+[Try the free demo in your browser](https://bhoz4-tools.pages.dev/try/edition-compare/). It runs on the built-in sample or your own files, and nothing is uploaded. It compares the first 10 pages of each PDF. Export is in the full version.
 
 ## Which one to use
 

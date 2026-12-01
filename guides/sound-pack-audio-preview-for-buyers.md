@@ -30,7 +30,9 @@ itch.io runs uploaded HTML in the page. A ZIP needs an `index.html`, at most 1,0
 
 I make [Sound Pack Preview Builder](https://bhoz4.itch.io/sound-pack-preview?utm_source=github&utm_medium=guide&utm_campaign=sound-pack-audio-preview-for-buyers) ($9). You load WAV, MP3 or Ogg clips, label and group them, tick the ones to publish and audition them. It exports a ZIP with an `index.html` player where buyers search, filter by group and click a clip to hear it. Only the clips you ticked go in. That ZIP is the player page Fix 3 needs.
 
-> It does not host anything: you upload the player yourself. It shows the total size of the ticked clips before export, so keep the itch.io limits above in mind. It runs in a current desktop browser. There is no free demo; a worked sample comes in the download. Treat every clip in the player as public, and only publish audio you have permission to share.
+> It does not host anything: you upload the player yourself. It shows the total size of the ticked clips before export, so keep the itch.io limits above in mind. It runs in a current desktop browser. Treat every clip in the player as public, and only publish audio you have permission to share.
+
+[Try the free demo in your browser](https://bhoz4-tools.pages.dev/try/sound-pack-preview/). It runs on the built-in sample or your own files, and nothing is uploaded. It reads up to 5 of your own clips. Export is in the full version.
 
 ## Which one to use
 

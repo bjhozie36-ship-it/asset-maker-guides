@@ -36,7 +36,9 @@ Searching is fast. Checking each hit by hand is still the slow part.
 
 I make [Gamebook Reference Check](https://bhoz4.itch.io/gamebook-reference-check?utm_source=github&utm_medium=guide&utm_campaign=check-gamebook-section-references) ($12). It reads explicit English directions such as "turn to 12" and "go to section 12". It flags duplicate section numbers and missing or ambiguous destinations. It exports the findings and their PDF page numbers as CSV. You unzip it and open index.html in desktop Chrome. The download includes a worked sample and a quick-start guide.
 
-> It needs a text-based PDF, so scanned books will not work. It looks for explicit English directions, so other wording or other languages may be missed. Review the headings and references it detects, especially in multi-column layouts. It checks the numbers, not whether the story makes sense. There is no free demo.
+> It needs a text-based PDF, so scanned books will not work. It looks for explicit English directions, so other wording or other languages may be missed. Review the headings and references it detects, especially in multi-column layouts. It checks the numbers, not whether the story makes sense.
+
+[Try the free demo in your browser](https://bhoz4-tools.pages.dev/try/gamebook-reference-check/). It runs on the built-in sample or your own files, and nothing is uploaded. It checks the first 40 sections of your book. Export is in the full version.
 
 ## Which one to use
 

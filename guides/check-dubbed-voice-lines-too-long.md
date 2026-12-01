@@ -30,7 +30,9 @@ The length comes from the file header, so it is the whole file, silence included
 
 I make [Dub Timing Check](https://bhoz4.itch.io/dub-timing-check?utm_source=github&utm_medium=guide&utm_campaign=check-dubbed-voice-lines-too-long) ($15). It imports cue IDs and duration budgets from a CSV. It matches WAV files to cues by filename. It flags long, short, missing, duplicate and unmatched takes. It exports a CSV for the pickup list. You unzip it and open index.html in desktop Chrome. The download includes a worked sample and a quick-start guide.
 
-> It reads PCM or IEEE-float WAV files only. It matches by filename, so your file names must carry the cue IDs. It measures the full file duration, including silence. It analyzes one locale at a time. There is no free demo.
+> It reads PCM or IEEE-float WAV files only. It matches by filename, so your file names must carry the cue IDs. It measures the full file duration, including silence. It analyzes one locale at a time.
+
+[Try the free demo in your browser](https://bhoz4-tools.pages.dev/try/dub-timing-check/). It runs on the built-in sample or your own files, and nothing is uploaded. It checks the first 10 lines. Export is in the full version.
 
 ## Which one to use
 

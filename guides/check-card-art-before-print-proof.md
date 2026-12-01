@@ -35,7 +35,9 @@ For a small deck this is enough. For a large deck with many backs it gets slow, 
 
 I make [Card Print Preflight](https://bhoz4.itch.io/card-print-preflight?utm_source=github&utm_medium=guide&utm_campaign=check-card-art-before-print-proof) ($12). It checks front and back PNG assignments against a CSV manifest. It flags missing, wrong-size, misnamed and unused artwork. It previews front and back trim guides and exports the findings. You unzip it and open index.html in desktop Chrome. The download includes a worked sample and a quick-start guide.
 
-> It checks PNG files only. Its built-in size is The Game Crafter Poker, plus one custom size you set. It does not replace your printer's template or the proof: compare its guides with your printer's current template and inspect the final proof. There is no free demo.
+> It checks PNG files only. Its built-in size is The Game Crafter Poker, plus one custom size you set. It does not replace your printer's template or the proof: compare its guides with your printer's current template and inspect the final proof.
+
+[Try the free demo in your browser](https://bhoz4-tools.pages.dev/try/card-print-preflight/). It runs on the built-in sample or your own files, and nothing is uploaded. It reads up to 5 of your own card images. Export is in the full version.
 
 ## Which one to use
 
